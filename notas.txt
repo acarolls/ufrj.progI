@@ -1,0 +1,246 @@
+O que é um algoritmo?
+Um algoritmo representa um conjunto de instruções sequenciais que, uma vez realizados, chegam a um
+objetivo específico.
+Sequência de operações executadas em ordem definida e não-ambígua, com o propósito de solucionar um 
+determinado problema.
+Os algoritmos devem sempre dar uma resposta que seja correta, possuir um número finito de instruções e
+suportar todo o domínio do problema que se proprõe a resolver.
+
+O que são Refinamentos Sucessivos?
+É a distribuição de complexidade de uma tarefa entre um conjunto de tarefas mais simples e específicas.
+
+
+O que é Pseudocódigo?
+É uma linguagem semi-estruturada (português estruturado);
+É a representação escrita de um algoritmo, ou seja, é o passo anterior a linguagem de programação em si.
+
+
+Divisão de um Programa em C (Cabeçalho, Dicionário de Dados e Corpo)
+CABEÇALHO 
+(informações sobre o programa, principalmente o que ele faz)
+Ex.:
+/*
+Este programa calcula as raízes reais de uma equação do 2 grau
+
+ENTRADA: Os coeficientes a, b e c de uma equação na forma: ax^2 + bx + c = 0
+
+SAIDA: Imprime na tela as raízes reais da equação, caso existam.
+
+RESTRIÇÃO: Não se considera o zero como um possível valor de a.
+
+//Biblioteca de funções primitivas 
+#include <stdio.h> //funções printf e scanf
+#include <math.h> //função sqrt (raiz quadrada)
+*/
+
+DICIONÁRIO DE DADOS 
+(define os dados que serão usados)
+int main() {
+    float a;                        //coef. angular
+    float b;                       //coef. linear
+    float c;                      //termo independente
+    float delta;                 //discriminante
+    float raiz1;                //1a raiz
+    float raiz2;               //2a raiz
+    
+}
+
+CORPO 
+(procedimentos que o programa deve executar)
+
+// Obtenção dos coeficientes
+scanf("%f %f %f", &a, &b, &c);
+// calculo do discriminante (delta)
+delta = b*b-4*a*c;
+// calculo das raizes
+if (delta >= 0 ) {
+    raiz1= (-b+sqrt(delta))/(2*a);
+    raiz2= (-b-sqrt(delta))/(2*a);
+    printf("Raizes: %f e %f", raiz1, raiz2);
+}
+else {
+    printf("Nao ha raizes reais.");
+}
+return 0;
+}
+
+DOCUMENTAÇÃO
+(comenta certos aspectos do programa)
+
+***AULA 2***
+
+O que é um programa?
+Um conjunto de instruções escritas em alguma linguagem de programação e que, uma vez carregadas na memória
+de um computador como um processo, fazem o computador executar uma tarefa.
+
+Pseudocódigo pouco refinado define o que fazer, ou seja, é aplicável quando queremos uma visão geral. 
+
+Pseudocódigo muito refinado define o que fazer e como fazer, ou seja, é útil na implementação de um
+programa, deixando sem margens para mais de uma interpretação.
+
+O que é uma variável?
+Formalmente, uma variável é um espaço de memória unicamente identificado pelo programa, para acessos de
+leitura e/ou escrita de dados.
+Uma variável sempre deve possuir um identificador (nome), endereço de memória e dado.
+
+IDENTIFICADOR 
+Símbolo que representa uma entidade criada pelo programador (por exemplo, uma variável).
+Cada linguagem define regras para a formação de identificadores. Em geral, são uma sequência de caracteres
+alfanuméricos (letras ou dígitos), sem acentos e cedilha e o primeiro caractere obrigatoriamente
+alfabético.
+Exemplos válidos: 
+int x1;
+int letra;
+int SOMA_TOTAL;
+int _B32;
+
+Exemplos inválidos: 
+int fim?; //? não é aceito
+int percentual%; //% não é aceito 
+int 123quatro; //iniciado com número 
+int hola!; //! não é aceito 
+int @ARROBA;  //@ não é aceito
+
+**ATENÇÃO**
+- C diferencia caracteres minúsculos de maiúsculos (Ex.: SOMA é diferente de soma);
+- Evitar identificadores que apenas se diferenciem pelo formato das letras (prejudica a legibilidade).
+
+Outros atributos de variáveis
+Além de identificador, endereço de memória e dado, variáveis também possuem:
+
+Tipo (de dado)
+Ex.: inteiro, racional caractere, etc. (e consequentemente tamanho, medido em bytes)
+
+Escopo (e consequentemente, visibilidade e tempo de vida)
+
+Regras de acesso (leitura e escrita? Somente leitura?)
+
+
+COMANDO DE ATRIBUIÇÃO
+Altera o valor (dado) de uma variável, pelo operador =
+
+Forma geral: variavel = expressao
+
+Exemplos: 
+a = 1;
+z = x + y;
+
+TIPOS DE EXPRESSÃO
+Uma expressão pode ser aritmética, relacional ou lógica.
+
+EXPRESSÃO ARITMÉTICA 
+Operadores e operandos numéricos. 
+Essas expressões são resolvidas antes de uma atribuição.
+
+Precedência dos operadores:
+1 - parênteses 
+2 - multiplicação, divisão e resto (de divisão)
+3 - adição e subtração
+
+EXEMPLO
+delta = b * b - 4 * a * c; (O programa vai resolver primeiro a expressão aritmética, para depois atribuir
+o resultado da operação na variável delta)
+
+Uma expressão aritmética pode conter variáveis e literais:
+
+Literal: valor que exprime a si mesmo e não o dado de uma variável ou o resultado de uma expressão.
+
+EXPRESSÃO RELACIONAL
+Compara valores/magnitudes
+
+Em C, uma comparaçãp produz:
+    0 (zero), se falsa;
+    1 (um), se verdadeira.
+
+Operadores relacionais: 
+< (menor que) (a < 10)
+<= (menor ou igual a) (x <= y)
+== (igual a) (4 == 2*2)
+> (maior que) (t > 0)
+>= (maior ou igual a) (delta >= 0)
+!= (diferente de) (x != 9+8*8)
+
+EXPRESSÃO LÓGICA
+Produz um valor de verdade (verdadeiro ou falso) a partir de expressões aritméticas e/ou da combinação de
+expressões relacionais via operadores E, OU e NÃO.
+
+Mesmo retorno das expressões relacionais.
+Operadores lógicos: 
+&& (E) (x >= -1) && (x <= 1)
+|| (OU) (x < -1) || (x > 1) z   (ATALHO= ALT + 179 │)
+! (NÃO) !(x < 0)
+
+TIPOS DE DADOS
+Um tipo de dado delimita o conjunto de valroes que uma variável pode representar, e consequentemente as 
+operações básicas que a variável suporta.
+
+Exemplos em C: int, float , char,...
+
+- Tipo inteiro (int)
+Representa um intervalo finito do conjunto matemático dos inteiros. (NÃO É POSSÍVEL REPRESENTAR UM INTEIRO 
+COMPLETO NO COMPUTADOR DEVIDO A LIMITAÇÃO DE MEMÓRIA)
+vários tipos inteiros em C (int, short int, long int, etc)
+operações: soma, subtração, multiplicação, divisão e resto.
+
+Exemplo de operações sobre o tipo inteiro
+int main() { 
+    int x, y, a, b, c, d, e, f; 
+    x = 10; 
+    y = 3;
+    a = x + y; 
+    b = x - y; 
+    c = x * y; 
+    d = x / y; // d recebe 3 (quociente da divisão inteira de 10 por 3) 
+    e = x % y; // e recebe 1 (o resto da divisão de 10 por 3) 
+    f = -x; // f recebe -10
+return 0;
+}
+
+- Tipo racional
+Represnta um intervalo dos racionais.
+três tipos em C: float, double e long double.
+operações: soma, subtração, multiplicação, divisão.
+
+Exemplos de operações sobre o tipo racional
+int main() { 
+    float p, q, x, z; 
+    int y; 
+    x = 10; 
+    z = 4.4; 
+    y = z; // y recebe 4 (parte decimal truncada, uma vez que y é inteiro)
+    p = 50 / 30; // p recebe 1.0 (divisão inteira) 
+    p = 50.0 / 30; // p recebe 1.6666… 
+    p = 50 / 30.0; // p recebe 1.6666… 
+    z = x / y; // z recebe 2.5 
+    y = x / y; // y recebe 2 (parte decimal truncada)
+}
+
+- Tipo booleano
+Contém apenas dois valores: verdadeiro e falso
+Em C:
+    Não há representação específica desse tipo.
+    São utilizados valores inteiros:
+        todo inteiro diferente de zero -> VERDADEIRO
+        valor zero -> FALSO 
+
+- Tipo caracter
+Representa letras, números e caracteres especiais (como a, +, !, #)
+Em C:
+    Codificado pelo tipo char
+    Na atribuição, coloca-se o caractere desejado entre as aspas simples
+
+Exemplo de atribuições sobre o tipo caractere
+int main() { 
+    char letraA, letraFMaiuscula, simboloSoma; 
+    letraA = ’a’; 
+    letraFMaiuscula = ’F’; 
+    simboloSoma = ’+’; 
+    return 0;
+}
+
+O que são compiladores?
+É um programa que realiza a conversão das linguagens de programação para a linguagem binária da máquina.
+
+
+Se erros aparecerem em grandes quantidades, há uma chance de que o primeiro erro desencadeou os outros,
+então o melhor a se fazer é olhar o primeiro erro e corrigi-lo antes de executar o programa novamente. 

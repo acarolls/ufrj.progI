@@ -1,0 +1,140 @@
+/*
+Autor:
+Data:
+Descrição:
+Entrada:
+Saĩda:
+Defesa:
+*/
+
+#include<stdio.h>
+
+int main() {
+char simbolo;
+printf("Digite um caractere.\n");
+scanf ("%c", &simbolo);
+switch(simbolo) {
+case '!':
+printf("Exclamacao.\n");
+break;
+case '?':
+printf("Interrogacao.\n");
+break;
+case '@':
+printf("O proximo simbolo eh %c.\n", simbolo + 1);
+break; //adicionando o break, impede que sejam impressos nos dois casos
+default:
+printf("Simbolo qualquer.\n");
+}
+return 0;
+}
+
+a)
+/*
+Autor:
+Data:
+Descrição:
+Entrada:
+Saĩda:
+Defesa:
+*/
+
+#include<stdio.h>
+
+int main() {
+    int N;
+    printf("Digite um numero inteiro:\n");
+    scanf("%d", &N);
+    (N%2 == 0) ? printf("-1") : printf("1");
+return 0;
+}
+
+b)
+/*
+Autor:
+Data:
+Descrição:
+Entrada:
+Saĩda:
+Defesa:
+*/
+
+#include<stdio.h>
+
+int main() {
+    float N;
+    printf("Digite um numero inteiro:\n");
+    scanf("%f", &N);
+    (N > 0) ? printf("1") : printf("0");
+return 0;
+}
+
+c)
+/*
+Autor:
+Data:
+Descrição:
+Entrada:
+Saĩda:
+Defesa:
+*/
+
+#include<stdio.h>
+
+int main() {
+    float n1, n2, n3;
+    printf("Digite tres numeros racionais\n");
+    scanf("%f %f %f", &n1, &n2, &n3);
+    (n1 > n2 && n1 > n3 ) ?  printf("O maior numero eh: %f", n1) : (n2 > n3) ? printf("O maior numero eh: %f", n2) : printf("O maior numero eh: %f", n3);
+    
+    
+return 0;
+}
+
+d)(ESTUDAR SOBRE OPERADORES TERNARIOS E TERMINAR EM CASA)
+/*
+Autor:
+Data:
+Descrição:
+Entrada:
+Saĩda:
+Defesa:
+*/
+
+#include<stdio.h>
+
+int main() {
+    float n1, n2, n3, media;
+    printf("Digite tres numeros racionais:\n");
+    scanf("%f %f %f", &n1, &n2, &n3);
+    (n1 > n2 && n1 > n3 ) ?  (n2 > n3) ? media = (n1+n2)/2 : media = ()
+
+    
+    
+    return 0;
+}
+e)
+/*
+Autor:
+Data:
+Descrição:
+Entrada:
+Saĩda:
+Defesa:
+*/
+//para letras maiusculas = 64 ate 91 (sem incluir os mesmos) letras minusculas = 96 ate 123
+#include<stdio.h>
+
+int main() {
+    char simbolo;
+    printf("Digite um caractere:\n");
+    scanf("%c", simbolo);
+    (64 < simbolo < 91) ? (96 < simbolo < 123) : printf("")
+
+    
+    
+    return 0;
+}
+
+Atividade 3
+

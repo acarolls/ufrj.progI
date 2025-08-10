@@ -1,0 +1,26 @@
+Execução do programa por meio de um terminal.
+Para a execução programa, ele precisa inicialmente ser convertido para a linguagem binária para, assim, o 
+computador executá-lo.
+
+Execução de um código em Linux
+1. Abrir um editor de texto, escrever o código no arquivo e salvar como extensão em .c.
+
+2. Abrir o terminal
+
+3. Criação de uma pasta para guardar os programas: mkdir nomeDaPasta
+
+4. Acessar a pasta utilizando: cd nomeDaPasta
+Para verificar qual o caminho a gente se encontra dentro do armazenamento do computador: pwd
+Para listar quias arquivos estão presentes na pasta onde estamos: ls 
+
+5. Compilamos o programa do seguinte modo: gcc aloMundo.c -o aloMundo.out -Wall (-o define
+o arquivo com .out, o W se refere a warnings e all indica todos eles, ou seja, o compilador exibirá todas
+as mensagens de alertas e erros do programa, caso existam problemas)
+
+6. Para execução do programa: ./aloMundo.out (o ./ ao início são necessários para indicar que o programa
+se encontra na respectiva pasta)
+
+
+
+
+
